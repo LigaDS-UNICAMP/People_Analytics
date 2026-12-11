@@ -1,117 +1,72 @@
-# 📊 [Nome do Projeto]
+# People Analytics
 
-![UNICAMP](https://img.shields.io/badge/Institui%C3%A7%C3%A3o-UNICAMP-red)
-![LigaDS](https://img.shields.io/badge/Liga-LigaDS-blue)
-![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit)
-![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow)
+## 📌 Descrição do Projeto
+Este projeto consiste em uma análise exploratória de dados (EDA) aplicada à área de **People Analytics** (Recursos Humanos). O objetivo principal é investigar fatores relacionados ao atrito e rotatividade de funcionários (*Employee Attrition*), realizando o tratamento, codificação de variáveis categóricas e análise de correlação entre diferentes métricas corporativas, como satisfação no trabalho, renda mensal, tempo de empresa e horas extras.
 
-> **Resumo Executivo:** Escreva aqui em 2 ou 3 linhas qual problema de negócio ou pesquisa este projeto resolve, qual base de dados foi utilizada e qual o principal entregável (ex: modelo preditivo, dashboard interativo, análise de segmentação).
+## 🛠️ Tecnologias Utilizadas
+* **Python 3**
+* **Pandas**: Manipulação, limpeza e *One-Hot Encoding* dos dados.
+* **Seaborn & Matplotlib**: Visualização de dados e geração de mapa de calor (*Heatmap*) para matriz de correlação.
+* **Jupyter Notebook / Google Colab**: Ambiente de desenvolvimento e execução.
 
-🔗 **[Acesse o Dashboard Interativo (Live Demo)](#)** *(adicione o link do Streamlit Cloud quando publicar)*
+## 📂 Estrutura do Projeto
+* `People_Analytics.ipynb`: Notebook contendo o fluxo de limpeza de dados, verificação de duplicatas/nulos, transformação de variáveis categóricas em binárias e análise de correlação.
+* `HR-Employee-Attrition.csv`: Base de dados utilizada na análise (necessária para execução local).
+* `requirements.txt`: Lista de dependências do projeto.
 
----
-
-## 📌 Contexto e Objetivos
-
-Explique brevemente o cenário do problema e liste os objetivos principais do projeto:
-
-- **Objetivo 1:** Realizar a limpeza, tratamento e análise exploratória dos dados (EDA).
-- **Objetivo 2:** Identificar padrões e gerar insights acionáveis sobre [tema].
-- **Objetivo 3:** Construir e validar um modelo de Machine Learning / aplicação interativa.
-
----
-
-## 🗂️ Estrutura do Repositório
-
-```text
-├── data/               # Bases de dados brutas e tratadas (.csv, .parquet)
-├── images/             # Gráficos e capturas de tela utilizados na documentação
-├── notebook/           # Jupyter Notebooks com a exploração e modelagem
-├── src/                # Scripts Python da aplicação (ex: app.py em Streamlit)
-├── .gitignore          # Arquivos ignorados pelo controle de versão
-├── requirements.txt    # Dependências e bibliotecas do projeto
-└── README.md           # Documentação principal do projeto
-```
-
----
-
-## 🚀 Cronograma de Desenvolvimento (Sprints)
-
-### 🔹 Sprint 1 — Entendimento do Problema e Análise Exploratória (EDA)
-- **Fonte dos Dados:** [Nome do Dataset e link]
-- **Principais etapas:** Tratamento de valores ausentes, análise de distribuições, correlações e levantamento de hipóteses.
-- **Notebook:** `notebook/01_exploracao_dados.ipynb`
-
-### 🔹 Sprint 2 — Modelagem e Avaliação
-- **Abordagem:** [Regressão / Classificação / Clusterização]
-- **Métricas avaliadas:** [Ex: RMSE, R², F1-Score, ROC-AUC]
-- **Resultado:** O modelo [Nome do Modelo] atingiu [valor da métrica], superando o baseline em [X%].
-
-### 🔹 Sprint 3 — Deploy e Visualização Interativa
-- **Ferramenta:** Streamlit (`src/app.py`)
-- **Funcionalidades:** Filtros dinâmicos, visualização de KPIs e simulação de previsões em tempo real.
-
----
-
-## 💡 Principais Insights e Resultados
-
-*(Substitua pelos gráficos salvos na pasta `images/` e destaque as descobertas mais relevantes)*
-
-![Exemplo de Gráfico](images/seu_grafico_aqui.png)
-
-- **Insight 1:** [Descreva uma descoberta clara apoiada pelos números].
-- **Insight 2:** [Descreva outra descoberta relevante].
-
----
-
-## ▶️ Como Executar Localmente (Passo a Passo)
-
-> **Pré-requisitos:** Ter o [Python](https://www.python.org/downloads/) (marque *"Add python.exe to PATH"* na instalação) e o [Git](https://git-scm.com/downloads) instalados no computador.
-
-1. **Abra o terminal na pasta desejada:**
-   * No Windows, abra o Explorador de Arquivos, entre na pasta onde deseja salvar o projeto (ex: `Documentos`), clique na barra de endereço lá em cima, digite `cmd` e pressione **Enter**.
-
-2. **Baixe o projeto (clone) e entre na pasta dele:**
-   *(Execute um comando por vez, apertando **Enter** após cada linha)*
+## 🚀 Como Executar o Projeto
+1. Clone este repositório:
    ```bash
-   git clone https://github.com/LigaDS-UNICAMP/[nome-do-repositorio].git
+   git clone <url-do-seu-repositorio>
    ```
-   ```bash
-   cd [nome-do-repositorio]
-   ```
-
-3. **Crie um ambiente virtual isolado (`venv`):**
-   ```bash
-   python -m venv venv
-   ```
-
-4. **Ative o ambiente virtual:**
-   * **No Windows (Prompt de Comando / CMD):**
-```bash
-venv\Scripts\activate
-```
-   * **No Linux / macOS:**
-```bash
-source venv/bin/activate
-```
-   *(Você saberá que funcionou quando aparecer `(venv)` no início da linha do terminal.)*
-
-5. **Instale as bibliotecas necessárias:**
+2. Instale as dependências necessárias:
    ```bash
    pip install -r requirements.txt
    ```
-
-6. **Execute a aplicação interativa:**
+3. Certifique-se de que o arquivo `HR-Employee-Attrition.csv` esteja no diretório correto (ajuste o caminho no código, caso não esteja rodando no Google Colab).
+4. Abra o Jupyter Notebook e execute as células:
    ```bash
-   streamlit run src/app.py
+   jupyter notebook
    ```
-   * Se o terminal pedir seu e-mail na primeira vez, basta apertar **Enter** em branco. O dashboard abrirá automaticamente no navegador (`http://localhost:8501`).
+````[cite: 45]
 
 ---
 
-## 👥 Equipe Responsável
+### 3. Arquivo `requirements.txt`
 
-- **[Nome do Membro 1]** — *Project Owner / Modelagem* · [GitHub](https://github.com/)
-- **[Nome do Membro 2]** — *Análise Exploratória / Visualização* · [GitHub](https://github.com/)
-- **Liga de Ciência de Dados (UNICAMP)** — *Gestão & Revisão Técnica*
+```text
+pandas
+seaborn
+matplotlib
+jupyter
+notebook
+```[cite: 45]
+
+---
+
+### 4. Arquivo `.gitignore`
+
+```text
+# Ambientes Virtuais
+venv/
+env/
+.venv/
+ENV/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Checkpoints do Jupyter Notebook
+.ipynb_checkpoints/
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Dados sensíveis ou locais (opcional)
+*.csv
+.env
+```
